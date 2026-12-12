@@ -4587,6 +4587,35 @@ export interface Config {
 ```
 <!-- END GENERATED config-catalog:@deepseek-ai/dsh-spill-policy -->
 
+<!-- BEGIN GENERATED config-catalog:@deepseek-ai/dsh-sre-rca-changes -->
+<a id="deepseek-aidsh-sre-rca-changes"></a>
+
+## `@deepseek-ai/dsh-sre-rca-changes`
+
+- `inject`: `agents` · `tools`
+- `source`: [`packages/experimental/sre-rca-changes/src/config.ts:30`](../packages/experimental/sre-rca-changes/src/config.ts)
+
+```ts config-catalog
+/** Deployment-varying configuration accepted from `cordis.yml`. */
+export interface Config {
+  /** Change-service root URL; the client appends `/api/v1/changes`. */
+  baseUrl: string
+  /** Credential reference holding an API key. Omit for an unauthenticated service. */
+  tokenEnv?: string
+  /** Lookback window in minutes; defaults to 120. */
+  windowMinutes?: number
+  /** Per-request deadline in milliseconds; defaults to 5000. */
+  timeoutMs?: number
+  /** Maximum changes retained in one snapshot; defaults to 50. */
+  maxItems?: number
+  /** Response-body byte cap; defaults to 1000000. */
+  maxResponseBytes?: number
+  /** Cap on the complete injected summary text; defaults to 4000. */
+  maxSummaryChars?: number
+}
+```
+<!-- END GENERATED config-catalog:@deepseek-ai/dsh-sre-rca-changes -->
+
 <!-- BEGIN GENERATED config-catalog:@deepseek-ai/dsh-ssh -->
 <a id="deepseek-aidsh-ssh"></a>
 

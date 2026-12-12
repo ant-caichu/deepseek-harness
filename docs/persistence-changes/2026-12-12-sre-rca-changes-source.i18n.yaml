@@ -1,0 +1,28 @@
+# Bilingual-pair consistency record for 2026-12-12-sre-rca-changes-source.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/persistence-changes/2026-12-12-sre-rca-changes-source.md
+/:
+  en: 3d5a424ae7d7e46b
+  zh: c22a8e4a62d8cc1a
+/2026-12-12-sre-rca-changes-source:
+  en: 0fc217e29dc6955c
+  zh: 67d04c38d6b59fa3
+/2026-12-12-sre-rca-changes-source/summary:
+  en: 217ed70ddfc1dce9
+  zh: ce91df336ed10a78
+/2026-12-12-sre-rca-changes-source/table-of-contents:
+  en: 6cf314a069ceb451
+  zh: 9adff678e9ecab3b
+/2026-12-12-sre-rca-changes-source/declaration:
+  en: 6907136f28e48c90
+  zh: 02f8298485f3d8e7
+/2026-12-12-sre-rca-changes-source/compatibility:
+  en: ceddc80385007af8
+  zh: bb5a96d2a8fa0ff6
+/2026-12-12-sre-rca-changes-source/verification:
+  en: 606a864e7e160cdf
+  zh: f87dffe02ad44a53
+/2026-12-12-sre-rca-changes-source/dev-note:
+  en: b75c8458928b72b9
+  zh: 003ba4e17b4b5269
