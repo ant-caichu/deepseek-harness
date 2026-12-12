@@ -697,6 +697,7 @@
       "@deepseek-ai/dsh-spill": ["./packages/spill/spill/src"],
       "@deepseek-ai/dsh-spill-local": ["./packages/spill/spill-local/src"],
       "@deepseek-ai/dsh-spill-policy": ["./packages/spill/spill-policy/src"],
+      "@deepseek-ai/dsh-sre-rca-changes": ["./packages/experimental/sre-rca-changes/src"],
       "@deepseek-ai/dsh-ssh": ["./packages/ssh/ssh/src"],
       "@deepseek-ai/dsh-ssh-helper-runtime": ["./packages/ssh/ssh-helper-runtime/src"],
       "@deepseek-ai/dsh-storage": ["./packages/storage/storage/src"],

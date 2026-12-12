@@ -1,0 +1,67 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/sre-rca-changes/README.md
+/:
+  en: ed47ea1aba9c96f1
+  zh: 926167e6a305d2c2
+/deepseek-ai-dsh-sre-rca-changes:
+  en: bdc6805bd172a8af
+  zh: 18ec0f5836fbc73b
+/deepseek-ai-dsh-sre-rca-changes/summary:
+  en: 10fc27b95d308dee
+  zh: aca97749a6d12267
+/deepseek-ai-dsh-sre-rca-changes/table-of-contents:
+  en: 3460b3e585e0c020
+  zh: 7ffafe068a00bc07
+/deepseek-ai-dsh-sre-rca-changes/use-this-package:
+  en: 86d832006cb3a69c
+  zh: f53314df4cfa40a9
+/deepseek-ai-dsh-sre-rca-changes/use-this-package/configuration:
+  en: 95850efb38dc44a6
+  zh: 0f3bf194a3bd7752
+/deepseek-ai-dsh-sre-rca-changes/use-this-package/what-the-model-can-do:
+  en: 32d46f0b7cb891ad
+  zh: f4fa906c1f3d58a1
+/deepseek-ai-dsh-sre-rca-changes/use-this-package/failures-and-recovery:
+  en: 8321ec7d976e86a5
+  zh: 2a83fc50f75ee93e
+/deepseek-ai-dsh-sre-rca-changes/understand-the-implementation:
+  en: c4d7b6e67e591d60
+  zh: a9413385f1707434
+/deepseek-ai-dsh-sre-rca-changes/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/deepseek-ai-dsh-sre-rca-changes/model-experience/task-start-change-summary:
+  en: 12a00d97b39454f7
+  zh: c091ccc33c2bcddc
+/deepseek-ai-dsh-sre-rca-changes/model-experience/task-start-change-summary/what-the-model-sees:
+  en: 56528d63c0b0791d
+  zh: 5372f096e82d4788
+/deepseek-ai-dsh-sre-rca-changes/model-experience/task-start-change-summary/what-the-model-sees/injected-change-summary:
+  en: 1ef04726fd639c39
+  zh: 553d1c2eaab1c696
+/deepseek-ai-dsh-sre-rca-changes/model-experience/task-start-change-summary/token-effect:
+  en: 214c77638a6d2e39
+  zh: 2604db0d361c3741
+/deepseek-ai-dsh-sre-rca-changes/model-experience/task-start-change-summary/kv-cache-effect:
+  en: 3c2ceddee6e9404e
+  zh: f3818738dcb5b595
+/deepseek-ai-dsh-sre-rca-changes/model-experience/sre-rca-changes-tool:
+  en: 0eab698d3322996c
+  zh: 5b47c6ff2c7d0fa0
+/deepseek-ai-dsh-sre-rca-changes/model-experience/sre-rca-changes-tool/what-the-model-sees:
+  en: d8f5842667381fe9
+  zh: b81dc02e3d9ee4b5
+/deepseek-ai-dsh-sre-rca-changes/model-experience/sre-rca-changes-tool/token-effect:
+  en: adadc2177d419632
+  zh: d50f60ca1e13f758
+/deepseek-ai-dsh-sre-rca-changes/model-experience/sre-rca-changes-tool/kv-cache-effect:
+  en: 3945105d5835bdcc
+  zh: 4a3afd78ac9b1600
+/deepseek-ai-dsh-sre-rca-changes/known-limitations-and-deferred-work:
+  en: 0b242c78883622c9
+  zh: da19a23204b6e72a
+/deepseek-ai-dsh-sre-rca-changes/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea
